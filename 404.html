@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Hemant Prasad</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9883;</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  .lost { min-height: 100vh; display: grid; place-items: center; text-align: center; }
+  .lost h1 { font-size: clamp(3.5rem, 12vw, 6rem); letter-spacing: -.03em; margin-bottom: .5rem; }
+  .lost p { color: var(--ink-soft); margin-bottom: 2rem; max-width: 42ch; margin-inline: auto; }
+</style>
+</head>
+<body>
+  <main class="lost">
+    <div class="wrap">
+      <p class="eyebrow">Error 404</p>
+      <h1>Missing</h1>
+      <p>
+        This page didn&rsquo;t survive the interaction. Most things around here are on the
+        front page anyway.
+      </p>
+      <a class="btn btn--primary" href="/">Back to the start</a>
+    </div>
+  </main>
+</body>
+</html>
